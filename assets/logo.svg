@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="110" viewBox="0 0 700 110">
+<rect x="8" y="10" width="88" height="88" rx="24" fill="#1D4ED8"/>
+<path d="M23 72 V45 L52 23 L81 45 V72 H63 V51 H42 V72 Z" fill="#fff"/>
+<path d="M25 39 L52 19 L79 39" fill="none" stroke="#bfdbfe" stroke-width="6" stroke-linecap="round"/>
+<text x="118" y="60" font-family="Arial" font-size="40" font-weight="700" fill="#111827">stormitoll</text>
+<text x="120" y="86" font-family="Arial" font-size="15" font-weight="700" letter-spacing="5" fill="#2563EB">CONSTRUCTION</text>
+</svg>

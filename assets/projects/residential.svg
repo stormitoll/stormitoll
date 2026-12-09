@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680">
+<rect width="1000" height="680" rx="42" fill="#f8fbff"/>
+<rect x="45" y="45" width="910" height="590" rx="28" fill="#ffffff" stroke="#dbeafe" stroke-width="4"/>
+<path d="M190 500 L190 330 L360 220 L540 330 V500 Z" fill="#1D4ED8" opacity=".95"/>
+<rect x="245" y="360" width="75" height="140" fill="#ffffff"/>
+<rect x="380" y="355" width="90" height="70" fill="#dbeafe"/>
+<rect x="580" y="270" width="230" height="230" rx="8" fill="#eaf2ff" stroke="#1D4ED8" stroke-width="8"/>
+<path d="M610 330 H780 M610 380 H780 M610 430 H745" stroke="#1D4ED8" stroke-width="14" stroke-linecap="round"/>
+<circle cx="815" cy="120" r="70" fill="#dbeafe"/>
+<text x="70" y="105" font-family="Arial" font-size="34" font-weight="700" fill="#111827">Modern Residence</text>
+<text x="70" y="145" font-family="Arial" font-size="15" font-weight="700" letter-spacing="2" fill="#1D4ED8">RESIDENTIAL</text>
+<text x="720" y="585" font-family="Arial" font-size="14" font-weight="700" fill="#6b7280">STORMITOLL CONSTRUCTION</text>
+</svg>
